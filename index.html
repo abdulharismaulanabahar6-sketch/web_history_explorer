@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h2>🏛️ HISTORY EXPLORER</h2>
+        <p>Game Edukasi Sejarah Indonesia</p>
+    </header>
+
+    <section id="home" class="card">
+        <div class="icon">📜</div>
+        <h1>History Explorer</h1>
+        <p>Uji pengetahuanmu tentang sejarah Indonesia!</p>
+        <p>100 Pertanyaan Menarik</p>
+        <button onclick="mulaiGame()">MULAI PERMAINAN</button>
+        <button class="secondary" onclick="instruksi()">Cara Bermain</button>
+    </section>
+
+    <section id="petunjuk" class="card hidden">
+        <h2>Cara Bermain</h2>
+        <p>1. Pilih jawaban yang benar.</p>
+        <p>2. Setiap jawaban benar mendapat 10 poin.</p>
+        <p>3. Selesaikan 100 pertanyaan.</p>
+        <p>4. Lihat hasil akhir permainan.</p>
+        <button onclick="mulaiGame()">MENGERTI</button>
+    </section>
+
+    <section id="game" class="card hidden">
+        <div class="status">
+            <span id="nomor">Soal 1/100</span>
+            <span>⭐ <span id="skor">0</span></span>
+        </div>
+
+        <div class="progress">
+            <div id="bar"></div>
+        </div>
+
+        <h2 id="pertanyaan"></h2>
+
+        <div id="pilihan"></div>
+
+        <p id="feedback"></p>
+
+        <button id="lanjut" class="hidden" onclick="berikutnya()">
+            SOAL BERIKUTNYA
+        </button>
+    </section>
+
+    <section id="hasil" class="card hidden">
+        <div class="icon">🏆</div>
+        <h1>Permainan Selesai!</h1>
+        <p>Skor Akhir Kamu</p>
+        <h1 id="nilai">0</h1>
+        <p id="pesan"></p>
+        <button onclick="mulaiGame()">MAIN KEMBALI</button>
+    </section>
+
+    <footer>
+        <p>© 2026 History Explorer</p>
+    </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
